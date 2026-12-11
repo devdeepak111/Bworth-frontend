@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "429208424132",
+    "project_id": "bworth-57489",
+    "storage_bucket": "bworth-57489.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:429208424132:android:04ebcb57727dc03c7b0391",
+        "android_client_info": {
+          "package_name": "com.bworth"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "429208424132-r2t0v4h055q30pl1vgpi997ht87p0fpg.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.bworth",
+            "certificate_hash": "5e8f16062ea3cd2c4a0d547876baa6f38cabf625"
+          }
+        },
+        {
+          "client_id": "429208424132-4g8o22l7doke1mh9cv6pnbt70aqpocnu.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCqetgFW-06hXbyWzL5q0zHCZI26tTAesg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "429208424132-4g8o22l7doke1mh9cv6pnbt70aqpocnu.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
